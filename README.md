@@ -1,27 +1,21 @@
-# celoselado.github.io
+# Portfólio Pessoal — Marcelo Alexandre
 
-# 🌐Portfólio Pessoal
+Site pessoal onde apresento meus projetos, habilidades e trajetória em tecnologia.
 
-Este repositório será o lar do meu portfólio pessoal, onde irei reunir e apresentar meus projetos, experiências, habilidades e trajetória na área de tecnologia.
+🔗 **Acesse:** https://celoselado.github.io
 
-## ✨ Sobre o Projeto
+## Sobre
 
-O objetivo deste portfólio é criar um espaço online para:
+Sou estudante de Ciência da Computação na UNINOVE (4º semestre, noturno), formado Desenvolvedor Java Full-Stack pela Generation Brasil (2023), e busco estágio em Desenvolvimento de Software. Este portfólio reúne projetos como IncluiJobs, a plataforma de teleconsultas do Challenge Hospital das Clínicas e o HidrataAlerta.
 
-- Apresentar meus projetos e habilidades;
-- Facilitar o contato com recrutadores e parceiros;
-- Demonstrar meu conhecimento técnico e criativo.
+## Tecnologias
 
-## 🔧 Tecnologias previstas
-
-As tecnologias e ferramentas que pretendo utilizar neste projeto incluem:
-
-- HTML5 & CSS3
+- HTML5
+- CSS3
 - JavaScript
+- GitHub Pages (publicação)
 
-## 📫 Contato
+## Contato
 
-Se quiser entrar em contato comigo ou compartilhar dicas, me manda uma mensagem no LinkedIn! 😊
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-celoselado-blue?logo=linkedin)](https://www.linkedin.com/in/celoselado/) 🐱‍🚀
-
-## 🚧 Em constante evolução
+- [LinkedIn](https://www.linkedin.com/in/celoselado/)
+- [GitHub](https://github.com/celoselado)
